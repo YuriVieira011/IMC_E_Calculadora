@@ -27,6 +27,9 @@
                 <li class="nav-item">
                     <a class="nav-link" href="contato.html">Contato</a>
                 </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="imc.html">IMC</a>
+                </li>
             </ul>
         </div>
     </nav>
@@ -65,10 +68,16 @@
                 <button id="calcular" class="btn btn-success mt-3">
                     Calcular
                 </button>
-                <button id="limpar" class="btn btn-warning mt-3">
+                <button id="limpar" class="btn btn-warning mt-3" onclick="limpar()">
                     Limpar
                 </button>
                 <div class="alert alert-info mt-3" id="resultado">
+                    Resultado aparecerá aqui
+                </div>
+                <div class="alert alert-info mt-3" id="resultadoIm_par">
+                    Resultado aparecerá aqui
+                </div>
+                <div class="alert alert-info mt-3" id="resultadoPosi_Negativo">
                     Resultado aparecerá aqui
                 </div>
             </div>
