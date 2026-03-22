@@ -17,7 +17,9 @@ function limpar(){
     $("#n2").val("");
     $("#n1").focus();
     $("input[name ='operacao']").prop("checked", false);
-    $("#resultado").html("Resultado: ");
+    $("#resultado").html("Resultado aparecerá aqui ");
+    $("#resultadoIm_par").html("Resultado aparecerá aqui ");
+    $("#resultadoPosi_Negativo").html("Resultado aparecerá aqui ");
 }
 
 function calcular(n1, n2, operacao){
