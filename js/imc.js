@@ -3,9 +3,9 @@ $("#calcular").click(function(){
     let altura = parseFloat($("#altura").val());
     //chamando a função calcular
     let imc = calcular(peso, altura);
-    let resultado2 = classificar(peso, altura);
+    let resultado = classificar(peso, altura);
     //mostrando na interface
-    $("#resultado").html("IMC: " + imc.toFixed(2) + ", Resultado: " + resultado2);
+    $("#resultado").html("Altura: "+ altura + " ,Peso: " + peso + ", IMC: " + imc.toFixed(2) + ", Resultado: " + resultado);
 });
 
 function limpar(){
@@ -16,7 +16,7 @@ function limpar(){
 }
 
 function calcular(peso, altura){
-    let imc = (peso / (altura * altura)) ;
+    let imc = (peso / (altura * altura));
 
     return imc;
 
@@ -24,22 +24,22 @@ function calcular(peso, altura){
 
 function classificar(peso, altura){
     let imc = peso / (altura * altura) ;
-    let resultado2;
+    let resultado;
 
     if (imc <= 18.5){
-        resultado2 = "Magreza";
+        resultado = "Magreza";
     }else if(imc >= 18.5 && imc <= 24.9){
-        resultado2 = "Normal";
+        resultado = "Normal";
     }else if(imc >= 25 && imc <= 29.9){
-        resultado2 = "Sobrepeso";
+        resultado = "Sobrepeso";
     }else if(imc >= 30 && imc <= 39.9){
-        resultado2 = "Obesidade";
+        resultado = "Obesidade";
     }else if (imc >= 40){
-        resultado2 = "Obesidade Grave";
+        resultado = "Obesidade Grave";
     }else{
-        resultado2 = "Erro";
+        resultado = "Erro";
     }
     
-    return resultado2;
+    return resultado;
 
 }
